@@ -1,0 +1,17 @@
+{
+  "name": "Safar — Qur’on va namoz",
+  "short_name": "Safar",
+  "description": "Qur’on tinglash, tajvidni mashq qilish, yodlash va namoz qo‘llanmasi.",
+  "lang": "uz",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#E8DCC7",
+  "theme_color": "#606C38",
+  "categories": ["education", "lifestyle"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
